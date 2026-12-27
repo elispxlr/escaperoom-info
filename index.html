@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informatik Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="grafik.css">
+  <link rel="stylesheet" href="start.css">
+</head>
+<body>
+  <!-- Startmenü -->
+  <section id="menue">
+    <h1>Flucht von der Info-Station</h1>
+    <div id="auswahl"></div>
+  </section>
+
+  <!-- Spielraum -->
+  <section id="spiel" hidden>
+    <header>
+      <button id="zurueck">Menü</button>
+      <h2 id="raumname"></h2>
+      <span id="fortschritt"></span>
+    </header>
+    <div id="raum">
+      <div id="tuer">ZU</div>
+      <div id="konsolen"></div>
+      <div id="figur">
+        <div class="antenne"></div>
+        <div class="kopf"><div class="auge"></div><div class="auge"></div></div>
+        <div class="koerper"></div>
+      </div>
+    </div>
+    <p id="hinweis">Laufen: Pfeiltasten oder WASD. Rätsel öffnen: E oder anklicken.</p>
+  </section>
+
+  <!-- Rätselfenster -->
+  <div id="fenster" hidden>
+    <div class="karte">
+      <h3 id="frage"></h3>
+      <pre id="code"></pre>
+      <div id="antworten"></div>
+      <p id="meldung"></p>
+      <button id="schliessen">Schließen</button>
+    </div>
+  </div>
+
+  <script src="raetsel.js"></script>
+  <script src="murmel.js"></script>
+  <script src="tauchen.js"></script>
+  <script src="fragen2.js"></script>
+  <script src="anfassen.js"></script>
+  <script src="avatar.js"></script>
+  <script src="deko.js"></script>
+  <script src="spiel.js"></script>
+  <script src="extras.js"></script>
+  <script src="start.js"></script>
+  <script src="lern.js"></script>
+</body>
+</html>
